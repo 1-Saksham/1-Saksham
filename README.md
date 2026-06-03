@@ -55,7 +55,3 @@
 ### GitHub Stats
 ![Profile Views](https://komarev.com/ghpvc/?username=1-Saksham&label=Profile%20views&color=0e75b6&style=for-the-badge)
 <br>
-![Sajal's GitHub Stats](https://github-readme-stats.vercel.app/api?username=1-Saksham&show_icons=true&theme=radical)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=1-Saksham&layout=compact&theme=radical&hide=jupyter%20notebook)
-
-![](https://raw.githubusercontent.com/mayhemantt/mayhemantt/Update/svg/Bottom.svg)
